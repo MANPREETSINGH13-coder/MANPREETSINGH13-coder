@@ -65,19 +65,8 @@ function pixelText(value, x, y, size, p) {
 async function avatarGrid(theme) {
   const p = palette[theme];
   const avatarPath = path.resolve(root, config.avatar);
-  const { data, info } = await sharp(avatarPath).rotate().resize(40, 40, { fit: 'cover', position: 'attention' }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
-  const squares = [];
-  const size = 7.1, gap = 1.05, originX = 54, originY = 54;
-  for (let y = 0; y < info.height; y++) for (let x = 0; x < info.width; x++) {
-    const at = (y * info.width + x) * info.channels;
-    const r = data[at], g = data[at + 1], b = data[at + 2];
-    const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
-    if (lum > 246) continue;
-    const shade = Math.max(1, Math.min(4, Math.floor((255 - lum) / 52)));
-    const delay = ((x + y * 40) % 48) * 0.025;
-    squares.push(rect(originX + x * (size + gap), originY + y * (size + gap), size, size, p.shades[shade], 1.8, `class="sq" style="--delay:${delay}s"`));
-  }
-  return squares.join('');
+  const photo = await sharp(avatarPath).rotate().resize(326, 326, { fit: 'cover', position: 'attention' }).png().toBuffer();
+  return `<defs><clipPath id="avatar-${theme}"><rect x="54" y="54" width="326" height="326" rx="18"/></clipPath></defs>${rect(50, 50, 334, 334, p.card, 22, `stroke="${p.border}" stroke-width="2"`)}<image x="54" y="54" width="326" height="326" href="data:image/png;base64,${photo.toString('base64')}" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar-${theme})"/>`;
 }
 
 function sampleData() {
