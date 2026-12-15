@@ -1,0 +1,54 @@
+{
+  "username": "MANPREETSINGH13-coder",
+  "name": "Manpreet Singh",
+  "shortName": "MANPREET",
+  "role": "Computer Science student and Web Developer",
+  "location": "Lucknow, India",
+  "avatar": "profile/assets/avatar.png",
+  "about": [
+    "Building healthcare and student focused web applications",
+    "Learning AI agents and full stack product development",
+    "Shipped a library management app and a personal portfolio",
+    "Started a B.Tech in Computer Science at BBAU in 2025"
+  ],
+  "stack": [
+    "JavaScript", "HTML", "CSS", "Node.js", "Express", "MongoDB", "Java", "Spring Boot",
+    "MySQL", "TypeScript", "Next.js", "Supabase", "Python", "OpenCV", "MediaPipe", "Git"
+  ],
+  "projects": [
+    {
+      "name": "CareFlow Hospital Queue",
+      "url": "https://github.com/MANPREETSINGH13-coder/careflow-hospital-queue",
+      "description": "Hospital appointments and queue tracking with patient, doctor, hospital and admin dashboards.",
+      "language": "JavaScript",
+      "tags": ["Express", "MongoDB", "Healthcare"]
+    },
+    {
+      "name": "BBAU Library Management System",
+      "url": "https://github.com/MANPREETSINGH13-coder/Library-Management-System-",
+      "description": "A JavaFX library app for book discovery, circulation workflows and role based dashboards.",
+      "language": "Java",
+      "tags": ["JavaFX", "Spring Boot", "MongoDB"]
+    },
+    {
+      "name": "SnackPilot AI",
+      "url": "https://github.com/MANPREETSINGH13-coder/SnackPilot-AI",
+      "description": "A smart canteen ordering app with menu search, cart, payments and staff dashboards.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Supabase", "Razorpay"]
+    },
+    {
+      "name": "Developer Portfolio",
+      "url": "https://github.com/MANPREETSINGH13-coder/MANPREETSINGH",
+      "description": "A personal portfolio for projects, skills, community work and the journey so far.",
+      "language": "HTML",
+      "tags": ["Portfolio", "Responsive", "JavaScript"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "url": "https://github.com/MANPREETSINGH13-coder", "icon": "github" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/manpreet-singh-27253a383", "icon": "linkedin" },
+    { "name": "Commudle", "url": "https://www.commudle.com/users/MANPREET_SINGH", "icon": "community" },
+    { "name": "Email", "url": "mailto:manpreets8549@gmail.com", "icon": "email" }
+  ]
+}
